@@ -93,7 +93,7 @@
   };
 
   // Optional: set your hosted ISO URL here when uploaded
-  const ISO_DOWNLOAD_URL = "";
+  const ISO_DOWNLOAD_URL = "https://sourceforge.net/projects/lumaos/files/lumaos.iso/download";
 
   const html = document.documentElement;
   const snackbar = document.getElementById("snackbar");
