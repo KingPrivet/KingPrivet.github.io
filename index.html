@@ -239,7 +239,8 @@
 
       <div class="guide-card">
         <div class="tab-row" role="tablist">
-          <button class="tab-btn active" data-tab="usb" data-i18n="tab_usb">Запись на USB</button>
+          <button class="tab-btn active" data-tab="usb" data-i18n="tab_usb">Запись на USB (Linux)</button>
+          <button class="tab-btn" data-tab="windows" data-i18n="tab_windows">Windows (Rufus / Ventoy)</button>
           <button class="tab-btn" data-tab="qemu" data-i18n="tab_qemu">Тест в QEMU</button>
           <button class="tab-btn" data-tab="build" data-i18n="tab_build">Сборка из исходников</button>
         </div>
@@ -251,6 +252,10 @@
               <pre><code>sudo dd bs=4M if=lumaos.iso of=/dev/sdX status=progress oflag=sync</code></pre>
               <button class="copy-btn" data-copy="sudo dd bs=4M if=lumaos.iso of=/dev/sdX status=progress oflag=sync" data-i18n="copy">Копировать</button>
             </div>
+          </div>
+
+          <div class="tab-panel" id="tab-windows">
+            <p class="panel-note" data-i18n="note_windows">1. Скачай Rufus (rufus.ie) или Ventoy (ventoy.net).<br />2. Выбери lumaos.iso и свою флешку (в Rufus при запросе выбери режим DD-образа).<br />3. Перезагрузи ПК, открой Boot Menu (F12 / F11 / F8 / Esc) и отключи Secure Boot в BIOS.</p>
           </div>
 
           <div class="tab-panel" id="tab-qemu">

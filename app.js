@@ -32,11 +32,14 @@
       dl_btn: "Скачать ISO (5.2 GB)",
       guide_eyebrow: "БЫСТРЫЙ СТАРТ",
       guide_title: "Запись и тестирование",
-      tab_usb: "Запись на USB",
+      tab_usb: "Запись на USB (Linux)",
+      tab_windows: "Windows (Rufus / Ventoy)",
       tab_qemu: "Тест в QEMU",
       tab_build: "Сборка из исходников",
       note_usb:
         "Замени /dev/sdX на свою флешку (проверь через lsblk). Также образ отлично работает через Ventoy.",
+      note_windows:
+        "1. Скачай Rufus (rufus.ie) или Ventoy (ventoy.net). 2. Выбери lumaos.iso и свою флешку (в Rufus при запросе выбери режим DD-образа). 3. Перезагрузи ПК, открой Boot Menu (F12 / F11 / F8 / Esc) и отключи Secure Boot в BIOS.",
       note_qemu: "Быстрый запуск собранного ISO в виртуальной машине с KVM и UEFI.",
       note_build:
         "Соберёт локальный AUR-репозиторий и упакует свежий ISO в out/ (пересборка занимает 2–4 минуты).",
@@ -77,11 +80,14 @@
       dl_btn: "Download ISO (5.2 GB)",
       guide_eyebrow: "QUICK START",
       guide_title: "Flash & Test",
-      tab_usb: "Flash to USB",
+      tab_usb: "Flash to USB (Linux)",
+      tab_windows: "Windows (Rufus / Ventoy)",
       tab_qemu: "Test in QEMU",
       tab_build: "Build from source",
       note_usb:
         "Replace /dev/sdX with your target USB drive (check with lsblk). Also works seamlessly with Ventoy.",
+      note_windows:
+        "1. Download Rufus (rufus.ie) or Ventoy (ventoy.net). 2. Select lumaos.iso and your USB drive (choose DD Image mode if Rufus prompts). 3. Reboot, open Boot Menu (F12 / F11 / F8 / Esc), and disable Secure Boot in BIOS.",
       note_qemu: "Boot the built ISO image instantly inside a KVM + UEFI virtual machine.",
       note_build:
         "Builds the local AUR repo and packages a fresh ISO into out/ (subsequent rebuilds take 2–4 minutes).",
