@@ -21,7 +21,7 @@
         "Встроенный установщик на рабочем столе и в CLI — перенесёт Live-систему на NVMe или SSD за пару минут.",
       f3_title: "Всё нужное сразу",
       f3_desc:
-        "Настроенные fish, kitty, foot, yay (AUR), PipeWire, Discord и свежие пакеты без личных файлов, кэша и мусора.",
+        "Настроенные fish, kitty, foot, yay (AUR), Flatpak (Flathub), PipeWire, Discord и свежие пакеты без личных файлов, кэша и мусора.",
       f4_title: "Live-сессия без барьеров",
       f4_desc:
         "Live-пользователь luma (пароль luma), вход через SDDM, фирменный звук запуска и быстрая пересборка образа через ./build.sh за 2–4 минуты.",
@@ -69,7 +69,7 @@
         "Built-in installer on the desktop and CLI — deploy your Live system to NVMe or SSD in just a few minutes.",
       f3_title: "Ready Out of the Box",
       f3_desc:
-        "Preconfigured fish, kitty, foot, yay (AUR), PipeWire, Discord, and clean packages with zero personal profiles or leftover cache.",
+        "Preconfigured fish, kitty, foot, yay (AUR), Flatpak (Flathub), PipeWire, Discord, and clean packages with zero personal profiles or leftover cache.",
       f4_title: "Frictionless Live Session",
       f4_desc:
         "Live user luma (password: luma), SDDM login, custom startup chime, and fast 2–4 minute ISO rebuilds via ./build.sh.",
