@@ -6,7 +6,7 @@
       nav_guide: "Запуск",
       hero_title: "Твой быстрый Arch.<br />Готовый с флешки.",
       hero_subtitle:
-        "LumaOS — чистая кастомная сборка на базе Arch Linux с Hyprland, оболочкой illogical-impulse, встроенным установщиком и нулём лишнего балласта.",
+        "LumaOS — чистая кастомная сборка на базе Arch Linux с Hyprland, оболочкой illogical-impulse и встроенным установщиком.",
       hero_cta_download: "Скачать ISO",
       hero_cta_guide: "Как запустить",
       chip_live: "Live: luma / luma",
@@ -28,7 +28,7 @@
       dl_eyebrow: "ЗАГРУЗКА",
       dl_title: "LumaOS ISO",
       dl_desc:
-        "Актуальный Live-образ (x86_64, UEFI + BIOS). Подходит для Ventoy, прямой записи на USB/NVMe и запуска в QEMU.",
+        "Актуальный Live-образ (x86_64, UEFI + BIOS). Подходит для Ventoy и прямой записи на USB-флешку, запуска в QEMU и установки на диск через luma install.",
       dl_btn: "Скачать ISO (5.2 GB)",
       guide_eyebrow: "БЫСТРЫЙ СТАРТ",
       guide_title: "Запись и тестирование",
@@ -54,7 +54,7 @@
       nav_guide: "Quick Start",
       hero_title: "Your fast Arch.<br />Ready from USB.",
       hero_subtitle:
-        "LumaOS is a clean custom Arch Linux build featuring Hyprland, illogical-impulse, a built-in GUI installer, and zero personal clutter.",
+        "LumaOS is a clean custom Arch Linux build featuring Hyprland, illogical-impulse, and a built-in GUI installer.",
       hero_cta_download: "Download ISO",
       hero_cta_guide: "Quick Start",
       chip_live: "Live: luma / luma",
@@ -76,7 +76,7 @@
       dl_eyebrow: "DOWNLOAD",
       dl_title: "LumaOS ISO",
       dl_desc:
-        "Latest Live ISO image (x86_64, UEFI + BIOS). Works great with Ventoy, direct USB/NVMe flashing, and QEMU.",
+        "Latest Live ISO image (x86_64, UEFI + BIOS). Works great with Ventoy, direct USB-stick flashing, QEMU, and disk installation via luma install.",
       dl_btn: "Download ISO (5.2 GB)",
       guide_eyebrow: "QUICK START",
       guide_title: "Flash & Test",
